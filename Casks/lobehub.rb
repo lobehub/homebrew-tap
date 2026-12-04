@@ -1,9 +1,9 @@
 cask "lobehub" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.3.6"
-  sha256 arm:   "79dab4f31d17ecf3a380369792c6d41ab72fafc7e5caa572e38ebb8906ef4e94",
-         intel: "3281d8916f02b77adf540d62be539ad6cc3ee7472f937186dd1e3dde640f23b3"
+  version "2.3.7"
+  sha256 arm:   "40b58eab53fad641c90653a6fca1a7f15755dffc15c892c0a463b4a7588215af",
+         intel: "1d6ce88bb00f263cc9cee820a9ea42991a787d3c321b9811ba969bc4e3ead7a0"
 
   url "https://github.com/lobehub/lobehub/releases/download/v#{version}/LobeHub-#{version}-#{arch}.dmg"
   name "LobeHub"
