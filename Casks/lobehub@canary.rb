@@ -1,6 +1,6 @@
 cask "lobehub@canary" do
-  version "2.3.8-canary.1"
-  sha256 "41a3d15234b839bb3c8848f753f89fa4f5b4b3946297faf19e42e0dd80da46bc"
+  version "2.3.10-canary.1"
+  sha256 "4ef0556da9e3b2953ee893282a39a99162b1d3c54f6a72c9c3c0e7449a783400"
 
   url "https://github.com/lobehub/lobehub/releases/download/v#{version}/LobeHub-#{version}-arm64.dmg"
   name "LobeHub Canary"
