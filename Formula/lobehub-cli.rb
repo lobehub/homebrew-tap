@@ -1,8 +1,8 @@
 class LobehubCli < Formula
   desc "CLI for LobeHub agents, workspace data and topics"
   homepage "https://github.com/lobehub/lobehub"
-  url "https://registry.npmjs.org/@lobehub/cli/-/cli-0.1.116.tgz"
-  sha256 "f521c3133100607afc6c418d4705285f5203a37d70f00e72cec52946846312ce"
+  url "https://registry.npmjs.org/@lobehub/cli/-/cli-0.1.124.tgz"
+  sha256 "18a7cf632817be376cca8bae9e84ead132c99166d306c196aaf17b395210ad5a"
   license "MIT"
 
   depends_on "node"
